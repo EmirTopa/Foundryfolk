@@ -109,6 +109,6 @@ The game draws its artwork locally with Canvas and SVG. The [banner](docs/foundr
 
 React, React DOM and Scheduler use the MIT licence. See the [runtime notices](public/THIRD-PARTY.txt). Vite, Vitest and React type definitions use MIT. TypeScript and Playwright use Apache-2.0. The [lockfile](package-lock.json) lists resolved dependency versions and licences.
 
-No repository licence has been chosen.
+Foundryfolk is available under the [MIT License](LICENSE).
 
 </details>
