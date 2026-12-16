@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="336" viewBox="0 0 320 84" shape-rendering="crispEdges" role="img" aria-labelledby="title">
+  <title id="title">Foundryfolk — a woodland settlement at sunrise</title>
+  <defs>
+    <linearGradient id="dawn" x2="0" y2="1">
+      <stop stop-color="#65a7a2"/><stop offset=".6" stop-color="#ffdc8a"/><stop offset="1" stop-color="#ed995b"/>
+    </linearGradient>
+    <path id="pine" d="M0 0h2v4h2v5h2v3H4v3h3v4h2v3H6v3h3v3h3v4H3v6h-4v-6h-10v-4h3v-3h3v-3h-3v-3h3v-4h3v-3h-3V9h3V4h2Z"/>
+    <g id="fir">
+      <use href="#pine" fill="#1c4140"/>
+      <path fill="#326453" d="M0 1h1v8h2v2h-7V9h2V5h2Zm-1 12h3v3h2v3H0v2h-6v-2h2v-3h3Zm0 9h3v5h4v2h-7v2h-9v-3h3v-2h4Z"/>
+      <path fill="#649052" d="M-2 9h3v1h-3Zm-2 8h3v2h-3Zm-3 9h5v2h-5Z"/>
+    </g>
+    <g id="hut">
+      <path fill="#372937" d="M0 0h25v15H0zM17-10h5V0h-5Z"/>
+      <path fill="#ac5d36" d="M1 4h23v10H1Z"/>
+      <path fill="#e5a254" d="M1 5h23v1H1Zm0 3h23v1H1Zm0 3h23v1H1Z"/>
+      <path fill="#4c3230" d="M-3 4V1h3v-3h3v-3h3v-2h13v2h3v3h3v3h3v3ZM10 8h5v7h-5ZM2 6h6v6H2Zm15 0h6v6h-6Z"/>
+      <path fill="#c85132" d="M0 1h2v-3h3v-2h2v-2h11v2h2v2h3v3h2v1H0Z"/>
+      <path fill="#fa9651" d="M2-2h3v-2h2v-2h11v2H8v2H6v2H2Zm10 1h6v1h-6Z"/>
+      <path fill="#ffdb75" d="M3 7h4v4H3Zm15 0h4v4h-4Z"/>
+    </g>
+    <!-- Hand-lettered five-by-seven pixel alphabet -->
+    <path id="F" d="M0 7V0h5v1H1v2h3v1H1v3Z"/>
+    <path id="O" fill-rule="evenodd" d="M1 0h3v1h1v5H4v1H1V6H0V1h1Zm0 1v5h3V1Z"/>
+    <path id="U" d="M0 0h1v6h3V0h1v6H4v1H1V6H0Z"/>
+    <path id="N" d="M0 7V0h1v1h1v2h1v1h1V0h1v7H4V6H3V5H2V3H1v4Z"/>
+    <path id="D" fill-rule="evenodd" d="M0 0h4v1h1v5H4v1H0Zm1 1v5h3V1Z"/>
+    <path id="R" fill-rule="evenodd" d="M0 7V0h4v1h1v2H4v1H3v1h1v1h1v1H4V6H3V5H2V4H1v3ZM1 1v2h3V1Z"/>
+    <path id="Y" d="M0 0h1v2h1v1h1V2h1V0h1v2H4v1H3v4H2V3H1V2H0Z"/>
+    <path id="L" d="M0 0h1v6h4v1H0Z"/>
+    <path id="K" d="M0 0h1v3h1V2h1V1h1V0h1v1H4v1H3v1H2v1h1v1h1v1h1v1H4V6H3V5H2V4H1v3H0Z"/>
+    <g id="word" transform="scale(3)">
+      <use href="#F"/><use href="#O" x="6"/><use href="#U" x="12"/><use href="#N" x="18"/><use href="#D" x="24"/><use href="#R" x="30"/><use href="#Y" x="36"/><use href="#F" x="42"/><use href="#O" x="48"/><use href="#L" x="54"/><use href="#K" x="60"/>
+    </g>
+  </defs>
+  <path fill="url(#dawn)" d="M0 0h320v84H0Z"/>
+  <path fill="#fff3b7" d="M257 9h10v2h4v4h2v10h-2v4h-4v2h-10v-2h-4v-4h-2V15h2v-4h4Z"/>
+  <path fill="#fff2cd" opacity=".65" d="M24 16h10v-3h7v-3h15v3h6v2h11v2H24Zm194 9h18v-3h10v-2h7v3h12v3h-47ZM141 9h16V7h12v2h9v1h-37Z"/>
+  <path fill="#819586" d="M0 47 38 24 91 52 126 33 185 58 233 40 249 44 288 23 320 43V84H0Z"/>
+  <path fill="#50796a" d="M0 37 58 51 98 45 158 61 202 49 226 53 280 37 320 52V84H0Z"/>
+  <path fill="#34584a" d="M0 47 95 59 130 56 173 62 211 59 255 51 320 44V84H0Z"/>
+  <path fill="#91a54f" d="M0 58 77 63 155 65 255 60 320 58V84H0Z"/>
+  <path fill="#e7b66b" d="M239 66h13v3h-21v3h-34v3h-15v4h31v5h-44v-4h-8v-5h12v-3h18v-2h30v-2h18Z"/>
+  <use href="#fir" transform="translate(47 34) scale(.9)"/><use href="#fir" transform="translate(59 43) scale(.65)"/>
+  <use href="#fir" transform="translate(268 37) scale(.85)"/><use href="#fir" transform="translate(282 24) scale(1.25)"/>
+  <use href="#hut" x="67" y="53"/><use href="#hut" x="232" y="53"/>
+  <path fill="#fff4cd" opacity=".75" d="M252 40h3v-3h-3Zm3-5h5v-3h-5Zm6-5h7v-2h-7Z"/>
+  <path fill="#678c42" d="M0 60 64 70 130 75 144 84H0Zm320 2-78 10-30 12h108Z"/>
+  <path fill="#344e38" d="M0 66 90 82 110 84H0Zm320 2-72 13-23 3h95Z"/>
+  <use href="#fir" transform="translate(25 12) scale(1.8)"/><use href="#fir" transform="translate(299 8) scale(2)"/>
+  <use href="#pine" transform="translate(3 -5) scale(2.5)" fill="#192f31"/><use href="#pine" transform="translate(318 -2) scale(2.4)" fill="#192f31"/>
+  <use href="#fir" transform="translate(43 43) scale(1.2)"/><use href="#fir" transform="translate(276 48) scale(1.1)"/>
+  <g transform="translate(63 20)">
+    <use href="#word" y="3" fill="#372735" stroke="#372735" stroke-width="1.6"/>
+    <use href="#word" fill="#412b26" stroke="#412b26" stroke-width="1.4"/>
+    <use href="#word" y="1.5" fill="#d68143"/>
+    <use href="#word" fill="#fff2c2"/>
+  </g>
+</svg>
